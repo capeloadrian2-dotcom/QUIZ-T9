@@ -1,0 +1,185 @@
+<div id="q9wrap" style="font-family: Arial, sans-serif; background-color: #0d1b2a; border-radius: 12px; padding: 40px 44px 48px; max-width: 860px; margin: 0 auto; color: #e8e8e8;">
+
+  <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+    <div style="background-color:#1e8449; border-radius:8px; padding:8px 16px;">
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#ffffff;">Unidad 9</span>
+    </div>
+    <span style="font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#4a6680;">Quiz de Autoaprendizaje · Salud, Fatiga y Bienestar</span>
+  </div>
+
+  <h2 style="font-family: Georgia, serif; font-size:32px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0; line-height:1.2;">Salud, Fatiga <em style="color:#e88c30; font-style:italic;">y Bienestar del Conductor</em></h2>
+  <p style="font-size:14px; color:#7a9ab5; margin:0 0 8px 0;">6 preguntas · Selección múltiple, completar y ordenar · Retroalimentación inmediata</p>
+  <div style="background-color:#071a0e; border:1px solid #1e5c30; border-radius:8px; padding:12px 16px; margin-bottom:28px;">
+    <p style="font-size:13px; color:#6dbb8a; margin:0;">💚 <strong style="color:#a0e0b8;">Recuerda:</strong> Un conductor fatigado equivale, según la OMS, a uno con 0,5 g/l de alcohol en sangre. Tu salud es la primera herramienta de seguridad vial.</p>
+  </div>
+
+  <div style="background-color:#111f30; border-radius:50px; height:6px; margin-bottom:32px; overflow:hidden;">
+    <div id="q9progress" style="background-color:#1e8449; height:6px; width:0%; border-radius:50px; transition:width 0.4s ease;"></div>
+  </div>
+
+  <!-- P1: Microsueño - cálculo interactivo -->
+  <div style="margin-bottom:24px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#27ae60; margin:0 0 10px 0;">Pregunta 1 de 6 · El microsueño — cálculo real</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 8px 0; line-height:1.6;">Un microsueño dura solo <strong style="color:#e88c30;">2 segundos</strong>. Si el vehículo viaja a <strong style="color:#e88c30;">90 km/h</strong>, ¿cuántos metros recorre completamente sin conductor activo?</p>
+      <div style="background-color:#0a1520; border-radius:8px; padding:14px 18px; margin-bottom:16px;">
+        <p style="font-size:13px; color:#5a7a9a; margin:0 0 4px 0; font-weight:700;">Pista: 90 km/h = 25 metros por segundo</p>
+        <p style="font-size:12px; color:#4a6680; margin:0;">Distancia = velocidad (m/s) × tiempo (s)</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q9check(1,'C','A')" id="q9p1A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) 10 metros — menos de lo que parece, no es tan peligroso</button>
+        <button onclick="q9check(1,'C','B')" id="q9p1B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) 25 metros — equivale a la longitud de un tráiler</button>
+        <button onclick="q9check(1,'C','C')" id="q9p1C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) 50 metros — equivale a media cancha de fútbol, sin ningún control</button>
+        <button onclick="q9check(1,'C','D')" id="q9p1D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) 100 metros — equivale a una cancha completa de fútbol</button>
+      </div>
+      <div id="q9fb1" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q9fb1t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P2: Alcohol límites -->
+  <div style="margin-bottom:24px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#27ae60; margin:0 0 10px 0;">Pregunta 2 de 6 · Alcohol y conducción profesional</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">Respecto a las drogas y sustancias psicotrópicas para conductores profesionales tipo E en Ecuador, ¿cuál es la norma correcta?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q9check(2,'D','A')" id="q9p2A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Se permiten en dosis bajas si el conductor no nota efectos visibles</button>
+        <button onclick="q9check(2,'D','B')" id="q9p2B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Solo se prohíben si superan el límite de 0,3 g/l establecido para conductores profesionales</button>
+        <button onclick="q9check(2,'D','C')" id="q9p2C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Están permitidas si fueron consumidas más de 12 horas antes del turno</button>
+        <button onclick="q9check(2,'D','D')" id="q9p2D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Están absolutamente prohibidas. Su consumo constituye un delito independientemente del nivel detectado</button>
+      </div>
+      <div id="q9fb2" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q9fb2t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P3: Prevención fatiga - ordenar (simulado) -->
+  <div style="margin-bottom:24px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#27ae60; margin:0 0 10px 0;">Pregunta 3 de 6 · Estrategias de prevención de fatiga</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">¿Cuál de las siguientes es una estrategia <strong style="color:#e88c30;">efectiva y recomendada</strong> para prevenir la fatiga al volante en viajes largos?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q9check(3,'B','A')" id="q9p3A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Consumir bebidas energizantes en abundancia para mantenerse despierto durante el turno</button>
+        <button onclick="q9check(3,'B','B')" id="q9p3B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Realizar pausas activas cada 2 horas: bajar del vehículo, caminar y estirar el cuerpo</button>
+        <button onclick="q9check(3,'B','C')" id="q9p3C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Escuchar música a alto volumen para estimular la concentración y evitar el sueño</button>
+        <button onclick="q9check(3,'B','D')" id="q9p3D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Hacer una comida abundante antes del turno nocturno para tener energía suficiente</button>
+      </div>
+      <div id="q9fb3" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q9fb3t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P4: Medicamentos -->
+  <div style="margin-bottom:24px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#27ae60; margin:0 0 10px 0;">Pregunta 4 de 6 · Medicamentos y conducción</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 8px 0; line-height:1.6;">Un compañero toma <strong style="color:#e88c30;">antihistamínicos</strong> de venta libre antes de cada turno. ¿Cuál es el riesgo real y la recomendación correcta?</p>
+      <div style="display:flex; flex-direction:column; gap:9px; margin-top:14px;">
+        <button onclick="q9check(4,'C','A')" id="q9p4A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) No hay riesgo porque son medicamentos de venta libre sin receta médica</button>
+        <button onclick="q9check(4,'C','B')" id="q9p4B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) El riesgo es mínimo si la dosis es la indicada en el empaque del medicamento</button>
+        <button onclick="q9check(4,'C','C')" id="q9p4C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Los antihistamínicos pueden afectar los reflejos. El conductor debe consultar con su médico antes de conducir bajo cualquier medicación</button>
+        <button onclick="q9check(4,'C','D')" id="q9p4D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Se debe tomar el medicamento al finalizar el turno, no antes de conducir</button>
+      </div>
+      <div id="q9fb4" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q9fb4t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P5: Comparación fatiga vs alcohol -->
+  <div style="margin-bottom:24px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#27ae60; margin:0 0 10px 0;">Pregunta 5 de 6 · Fatiga extrema vs. alcohol</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">Según estudios citados en el compendio, el rendimiento cognitivo de un conductor que lleva <strong style="color:#e88c30;">8 horas continuas al volante</strong> se compara con el de una persona con:</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q9check(5,'B','A')" id="q9p5A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) 0,1 g/l de alcohol en sangre — un efecto mínimo casi imperceptible</button>
+        <button onclick="q9check(5,'B','B')" id="q9p5B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) 0,5 g/l de alcohol en sangre — nivel que supera el límite legal para conductores profesionales</button>
+        <button onclick="q9check(5,'B','C')" id="q9p5C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) 1,2 g/l de alcohol en sangre — estado de ebriedad visible</button>
+        <button onclick="q9check(5,'B','D')" id="q9p5D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) La fatiga no tiene comparación posible con los efectos del alcohol</button>
+      </div>
+      <div id="q9fb5" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q9fb5t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- P6: Salud preventiva -->
+  <div style="margin-bottom:32px;">
+    <div style="background-color:#111f30; border:1px solid #1e3452; border-radius:10px; padding:22px 28px;">
+      <p style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#27ae60; margin:0 0 10px 0;">Pregunta 6 de 6 · Salud preventiva del conductor profesional</p>
+      <p style="font-size:16px; color:#f0f0f0; margin:0 0 18px 0; line-height:1.6;">¿Cuál de las siguientes condiciones de salud puede afectar directamente la conducción <strong style="color:#e88c30;">antes de que el conductor la note</strong>, según el compendio?</p>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button onclick="q9check(6,'C','A')" id="q9p6A" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">A) Un esguince de tobillo sin tratamiento — limita el uso del pedal de freno</button>
+        <button onclick="q9check(6,'C','B')" id="q9p6B" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">B) Una fractura de muñeca en proceso de curación — limita el control del volante</button>
+        <button onclick="q9check(6,'C','C')" id="q9p6C" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">C) Cambios en la visión por diabetes — afectan la percepción antes de que el conductor los detecte conscientemente</button>
+        <button onclick="q9check(6,'C','D')" id="q9p6D" style="background-color:#1a2e42; border:2px solid #2c4260; border-radius:8px; padding:11px 18px; color:#c8d6e5; font-size:14px; cursor:pointer; text-align:left;">D) Dolor de cabeza leve — siempre es visible y el conductor puede autoevaluarse con precisión</button>
+      </div>
+      <div id="q9fb6" style="display:none; margin-top:14px; background-color:#0f1e2e; border-left:4px solid #ccc; border-radius:0 8px 8px 0; padding:13px 18px;">
+        <p id="q9fb6t" style="font-size:14px; color:#8fafc8; margin:0; line-height:1.65;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resultado final con mensaje motivacional -->
+  <div id="q9result" style="display:none; background-color:#111f30; border:2px solid #1e8449; border-radius:12px; padding:28px; text-align:center;">
+    <p style="font-size:14px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#27ae60; margin:0 0 8px 0;">Resultado Final — Unidad 9</p>
+    <p id="q9score" style="font-family:Georgia,serif; font-size:40px; font-weight:700; color:#f0f0f0; margin:0 0 8px 0;"></p>
+    <p id="q9msg" style="font-size:15px; color:#8fafc8; margin:0 0 16px 0;"></p>
+    <div style="background-color:#071a0e; border:1px solid #1e5c30; border-radius:8px; padding:12px 16px; margin-bottom:20px;">
+      <p style="font-size:13px; color:#6dbb8a; margin:0; line-height:1.65;">🏁 <strong style="color:#a0e0b8;">¡Has completado el compendio completo de Teoría de la Conducción Tipo E!</strong> Tu preparación es la mejor garantía de seguridad en la vía.</p>
+    </div>
+    <button onclick="q9reset()" style="background-color:#1e8449; border:none; border-radius:8px; padding:12px 32px; color:#ffffff; font-size:14px; font-weight:700; cursor:pointer;">↺ Intentar de nuevo</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var q9data={
+    1:{correct:'C',msgs:{right:'✅ ¡Correcto! 90 km/h = 25 m/s. En 2 segundos: <strong style="color:#f0f0f0;">25 × 2 = 50 metros</strong> sin conductor activo. Equivale a media cancha de fútbol. En ese espacio puede haber un frenazo, un animal, una curva. El microsueño es impredecible — solo la prevención es eficaz.',wrong:'❌ Incorrecto. El cálculo correcto: 90 km/h = 25 m/s. En 2 segundos = <strong style="color:#f0f0f0;">50 metros</strong> completamente sin control. Una distancia en la que puede ocurrir cualquier emergencia.'}},
+    2:{correct:'D',msgs:{right:'✅ ¡Correcto! Las drogas y sustancias psicotrópicas están <strong style="color:#f0f0f0;">absolutamente prohibidas</strong> para conductores profesionales. Su consumo es un <strong style="color:#f0f0f0;">delito independientemente del nivel detectado</strong> — no existe umbral permitido.',wrong:'❌ Incorrecto. Para conductores profesionales, las drogas y sustancias psicotrópicas están absolutamente prohibidas. No hay nivel mínimo permitido — cualquier consumo constituye delito.'}},
+    3:{correct:'B',msgs:{right:'✅ ¡Correcto! Las <strong style="color:#f0f0f0;">pausas activas cada 2 horas</strong> — bajarse, caminar y estirar — son la estrategia más efectiva. Las bebidas energizantes en exceso y las comidas abundantes antes de conducir generan el efecto contrario: mayor fatiga posterior.',wrong:'❌ Incorrecto. Las pausas activas cada 2 horas son la estrategia recomendada. Las bebidas energizantes en exceso producen fatiga posterior. Las comidas abundantes generan somnolencia. La música no previene el microsueño.'}},
+    4:{correct:'C',msgs:{right:'✅ ¡Correcto! Los antihistamínicos, ansiolíticos y relajantes musculares pueden <strong style="color:#f0f0f0;">afectar los reflejos</strong> aunque sean de venta libre. El conductor <strong style="color:#f0f0f0;">debe consultar con su médico antes de conducir bajo cualquier medicación</strong>.',wrong:'❌ Incorrecto. Los medicamentos de venta libre también pueden afectar los reflejos y la atención. El compendio es claro: el conductor debe consultar con su médico antes de conducir bajo cualquier medicación.'}},
+    5:{correct:'B',msgs:{right:'✅ ¡Correcto! Estudios citados en el compendio establecen que conducir 8 horas continuas afecta el rendimiento cognitivo de forma equivalente a tener <strong style="color:#f0f0f0;">0,5 g/l de alcohol en sangre</strong> — nivel que supera el límite legal para conductores profesionales ecuatorianos.',wrong:'❌ Incorrecto. El compendio indica que 8 horas continuas de conducción equivalen cognitivamente a <strong style="color:#f0f0f0;">0,5 g/l de alcohol en sangre</strong>. Este dato es fundamental para entender la gravedad de la fatiga.'}},
+    6:{correct:'C',msgs:{right:'✅ ¡Correcto! La <strong style="color:#f0f0f0;">diabetes afecta la visión y los reflejos antes de que el conductor los note conscientemente</strong>. Por eso el compendio recomienda controles periódicos de glucosa y exámenes de visión regulares para todos los conductores profesionales.',warn:'❌ Incorrecto. Las lesiones físicas visibles (esguince, fractura) son obvias para el conductor. El peligro más insidioso es la <strong style="color:#f0f0f0;">diabetes</strong>, que puede deteriorar la visión y los reflejos gradualmente, sin que el conductor lo note hasta que ya es un problema grave.'}}
+  };
+  var q9sc=0,q9ans={};
+  window.q9check=function(q,correct,chosen){
+    if(q9ans[q]) return;
+    q9ans[q]=chosen;
+    var d=q9data[q],ok=(chosen===correct);
+    if(ok) q9sc++;
+    ['A','B','C','D'].forEach(function(o){
+      var b=document.getElementById('q9p'+q+o);if(!b)return;
+      b.style.cursor='default';
+      if(o===correct){b.style.backgroundColor='#0d3322';b.style.borderColor='#27ae60';b.style.color='#2ecc71';}
+      else if(o===chosen&&!ok){b.style.backgroundColor='#3a1010';b.style.borderColor='#c0392b';b.style.color='#e74c3c';}
+    });
+    var fb=document.getElementById('q9fb'+q),fbt=document.getElementById('q9fb'+q+'t');
+    fb.style.display='block';fb.style.borderLeftColor=ok?'#27ae60':'#c0392b';
+    fbt.innerHTML='<span style="color:'+(ok?'#7ecfa0':'#e08080')+'">'+d.msgs[ok?'right':(d.msgs.warn||d.msgs.wrong)]+'</span>';
+    document.getElementById('q9progress').style.width=(Object.keys(q9ans).length/6*100)+'%';
+    if(Object.keys(q9ans).length===6){setTimeout(function(){
+      document.getElementById('q9result').style.display='block';
+      document.getElementById('q9score').textContent=q9sc+' / 6';
+      var p=(q9sc/6)*100;
+      document.getElementById('q9msg').textContent=p===100?'🏆 ¡Perfecto! Tienes plena conciencia sobre salud, fatiga y bienestar profesional.':p>=67?'👍 Buen resultado. Recuerda: tu salud es tu primera herramienta de seguridad.':'📖 Repasa la Unidad 9 — la fatiga y la salud son factores críticos de seguridad vial.';
+    },600);}
+  };
+  window.q9reset=function(){
+    q9sc=0;q9ans={};
+    document.getElementById('q9progress').style.width='0%';
+    document.getElementById('q9result').style.display='none';
+    for(var q=1;q<=6;q++){
+      var fb=document.getElementById('q9fb'+q);if(fb)fb.style.display='none';
+      ['A','B','C','D'].forEach(function(o){
+        var b=document.getElementById('q9p'+q+o);
+        if(!b)return;
+        b.style.backgroundColor='#1a2e42';b.style.borderColor='#2c4260';b.style.color='#c8d6e5';b.style.cursor='pointer';
+      });
+    }
+  };
+})();
+</script>
